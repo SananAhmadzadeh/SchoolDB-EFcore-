@@ -2,9 +2,6 @@
 using DataBaseAndTableCreatedWithEF_Core_ConsolePoject.Constant;
 using DataBaseAndTableCreatedWithEF_Core_ConsolePoject.Models;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Metadata.Internal;
-using System;
-using static Microsoft.EntityFrameworkCore.DbLoggerCategory;
 
 namespace DataBaseAndTableCreatedWithEF_Core_ConsolePoject.DAL
 {
